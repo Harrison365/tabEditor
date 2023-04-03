@@ -10,7 +10,7 @@ h1 {
 form {
   text-align: center;
 }
-input {
+#text {
   display: block;
   margin-bottom: 10px;
   padding: 5px;
