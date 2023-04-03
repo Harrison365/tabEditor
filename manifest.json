@@ -6,5 +6,6 @@
   "action": {
     "default_popup": "Popup.html",
     "default_title": "Tab Editor"
-  }
+  },
+  "description": "Change the title of your tabs."
 }
