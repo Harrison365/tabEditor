@@ -1,11 +1,13 @@
 body {
-  background-color: slategray;
+  background-color: #494d56;
 }
 
 h1 {
-  color: black;
+  color: white;
   text-align: center;
   margin-bottom: 5px;
+  font: Helvetica;
+  font-weight: 500;
 }
 
 form {
@@ -18,12 +20,18 @@ form {
   font-size: 16px;
   border: 1px solid gray;
   border-radius: 3px;
+  text-align: center;
+}
+
+label {
+  color: white;
 }
 
 button {
   padding: 2px 10px;
-  background-color: darkslategrey;
-  color: white;
+  background-color: #0092ca;
+  color: black;
+  font-weight: bold;
   border: none;
   border-radius: 3px;
   margin-bottom: 5px;
