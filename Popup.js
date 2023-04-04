@@ -30,7 +30,7 @@ form.addEventListener("submit", (event) => {
       if (count < 1) {
         const errMsg = document.createElement("p");
         errMsg.innerText =
-          "Sorry, we cant edit 'New Tab' titles... Blame Google.";
+          "Sorry, we can't edit 'New Tab' titles... Blame Google.";
         parent.appendChild(errMsg);
         setTimeout(() => {
           parent.removeChild(errMsg);
