@@ -17,7 +17,7 @@ form {
   display: block;
   margin-bottom: 10px;
   padding: 5px;
-  font-size: 16px;
+  font-size: 15px;
   border: 1px solid gray;
   border-radius: 3px;
   text-align: center;
@@ -29,10 +29,29 @@ label {
 
 button {
   padding: 2px 10px;
-  background-color: #0092ca;
+  background-color: #01a3e3;
   color: black;
   font-weight: bold;
   border: none;
   border-radius: 3px;
   margin-bottom: 5px;
+}
+
+button:active {
+  background-color: #00709c;
+}
+
+#clear {
+  padding: 2px 4px;
+  background-color: rgb(194, 3, 3);
+  color: white;
+}
+
+#clear:active {
+  background-color: rgb(150, 2, 2);
+  color: rgb(231, 231, 231);
+}
+
+p {
+  color: white;
 }

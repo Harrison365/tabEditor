@@ -11,9 +11,12 @@
     <script src="./popup.js" defer></script>
     <h1>Tab Editor</h1>
     <form id="form">
-      <label for="text">Rename Tab:</label>
-      <input id="text" />
-      <button id="button" type="submit">Ok</button>
+      <input id="text" placeholder="Rename Tab" />
+      <div id="buttonDiv">
+        <button id="button" type="submit">Ok</button>
+        <button id="clear">Clear</button>
+      </div>
+      <div id="parent"></div>
     </form>
   </body>
 </html>
