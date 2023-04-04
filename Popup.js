@@ -35,7 +35,7 @@ form.addEventListener("submit", (event) => {
         setTimeout(() => {
           parent.removeChild(errMsg);
           count--;
-        }, 2000);
+        }, 3000);
         count++;
       }
     }
