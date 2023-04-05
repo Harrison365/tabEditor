@@ -8,6 +8,8 @@
     "default_title": "Tab Editor"
   },
   "icons": {
+    "16": "palette.png",
+    "48": "palette.png",
     "128": "palette.png"
   },
   "description": "Change the title of your tabs."
